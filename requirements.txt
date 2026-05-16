@@ -1,0 +1,12 @@
+# install these required libraries 
+# Im using python (3.12.10) virtual environment 
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+jupyter
+ipykernel
+
+# pip install -r requirements.txt
